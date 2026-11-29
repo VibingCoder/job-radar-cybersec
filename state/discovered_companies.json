@@ -3686,7 +3686,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-11-25",
-    "hit_count": 71,
+    "hit_count": 78,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -4479,7 +4479,7 @@
     "name": "Dragonfli Group",
     "first_seen": "2026-09-17",
     "last_seen": "2026-11-26",
-    "hit_count": 44,
+    "hit_count": 45,
     "sample_titles": [
       "Mid-Level Penetration Tester",
       "Junior Security Engineer",
@@ -6043,7 +6043,7 @@
     "name": "Trissential",
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
-    "hit_count": 6,
+    "hit_count": 7,
     "sample_titles": [
       "Cybersecurity Engineer \u2013 Incident Response & Remediation"
     ]
@@ -6073,6 +6073,24 @@
     "hit_count": 1,
     "sample_titles": [
       "Mainframe Logical Security Engineer - MLSE 1009 DP09"
+    ]
+  },
+  "synechron": {
+    "name": "Synechron",
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-28",
+    "hit_count": 1,
+    "sample_titles": [
+      ".Net and Application Security Engineer"
+    ]
+  },
+  "phyton talent advisors": {
+    "name": "Phyton Talent Advisors",
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-28",
+    "hit_count": 1,
+    "sample_titles": [
+      "Information Security Analyst"
     ]
   }
 }
