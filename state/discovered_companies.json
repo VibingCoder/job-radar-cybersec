@@ -3686,7 +3686,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-11-25",
-    "hit_count": 78,
+    "hit_count": 85,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -4479,7 +4479,7 @@
     "name": "Dragonfli Group",
     "first_seen": "2026-09-17",
     "last_seen": "2026-11-26",
-    "hit_count": 45,
+    "hit_count": 46,
     "sample_titles": [
       "Mid-Level Penetration Tester",
       "Junior Security Engineer",
@@ -6043,7 +6043,7 @@
     "name": "Trissential",
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
-    "hit_count": 7,
+    "hit_count": 8,
     "sample_titles": [
       "Cybersecurity Engineer \u2013 Incident Response & Remediation"
     ]
@@ -6079,7 +6079,7 @@
     "name": "Synechron",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       ".Net and Application Security Engineer"
     ]
@@ -6088,9 +6088,18 @@
     "name": "Phyton Talent Advisors",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Information Security Analyst"
+    ]
+  },
+  "georgia's own credit union": {
+    "name": "Georgia's Own Credit Union",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
     ]
   }
 }
