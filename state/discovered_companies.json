@@ -3686,7 +3686,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-11-25",
-    "hit_count": 64,
+    "hit_count": 71,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -4479,7 +4479,7 @@
     "name": "Dragonfli Group",
     "first_seen": "2026-09-17",
     "last_seen": "2026-11-26",
-    "hit_count": 43,
+    "hit_count": 44,
     "sample_titles": [
       "Mid-Level Penetration Tester",
       "Junior Security Engineer",
@@ -6043,7 +6043,7 @@
     "name": "Trissential",
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
-    "hit_count": 5,
+    "hit_count": 6,
     "sample_titles": [
       "Cybersecurity Engineer \u2013 Incident Response & Remediation"
     ]
@@ -6064,6 +6064,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Founding Security Researcher (AI Security)"
+    ]
+  },
+  "compu-vision consulting inc.": {
+    "name": "Compu-Vision Consulting Inc.",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "hit_count": 1,
+    "sample_titles": [
+      "Mainframe Logical Security Engineer - MLSE 1009 DP09"
     ]
   }
 }
