@@ -3685,8 +3685,8 @@
   "deloitte": {
     "name": "Deloitte",
     "first_seen": "2026-08-14",
-    "last_seen": "2026-11-25",
-    "hit_count": 99,
+    "last_seen": "2026-11-26",
+    "hit_count": 105,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -4452,7 +4452,7 @@
     "name": "Air space Intelligence",
     "first_seen": "2026-09-16",
     "last_seen": "2026-11-29",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Security Engineer"
     ]
@@ -4479,7 +4479,7 @@
     "name": "Dragonfli Group",
     "first_seen": "2026-09-17",
     "last_seen": "2026-11-26",
-    "hit_count": 48,
+    "hit_count": 49,
     "sample_titles": [
       "Mid-Level Penetration Tester",
       "Junior Security Engineer",
