@@ -90,13 +90,14 @@
   "spacex": {
     "name": "SpaceX",
     "first_seen": "2026-04-24",
-    "last_seen": "2026-11-28",
-    "hit_count": 7,
+    "last_seen": "2026-12-02",
+    "hit_count": 10,
     "sample_titles": [
       "Information Security Analyst",
       "Security Engineer (Embedded & Networking)",
       "Security Engineer (Embedded OT)",
-      "Security Engineer (Blue Team)"
+      "Security Engineer (Blue Team)",
+      "Security Engineer, Kubernetes"
     ]
   },
   "little caesars": {
@@ -1074,8 +1075,8 @@
   "bright vision technologies": {
     "name": "Bright Vision Technologies",
     "first_seen": "2026-05-18",
-    "last_seen": "2026-10-25",
-    "hit_count": 321,
+    "last_seen": "2026-12-01",
+    "hit_count": 322,
     "sample_titles": [
       "Application Security Engineer",
       "AI Security Engineer",
@@ -6101,6 +6102,24 @@
     "hit_count": 1,
     "sample_titles": [
       "Security Engineer"
+    ]
+  },
+  "genesis10": {
+    "name": "Genesis10",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "hit_count": 1,
+    "sample_titles": [
+      "Information Security Analyst - Hybrid"
+    ]
+  },
+  "uniswap": {
+    "name": "Uniswap",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "hit_count": 1,
+    "sample_titles": [
+      "Application Security Engineer"
     ]
   }
 }
