@@ -91,7 +91,7 @@
     "name": "SpaceX",
     "first_seen": "2026-04-24",
     "last_seen": "2026-12-02",
-    "hit_count": 10,
+    "hit_count": 11,
     "sample_titles": [
       "Information Security Analyst",
       "Security Engineer (Embedded & Networking)",
@@ -357,13 +357,14 @@
   "teksystems": {
     "name": "TEKsystems",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-10-28",
-    "hit_count": 13,
+    "last_seen": "2026-12-03",
+    "hit_count": 14,
     "sample_titles": [
       "Security Engineer",
       "Security Analyst/Engineer",
       "Network Security Engineer",
-      "Application Security Engineer"
+      "Application Security Engineer",
+      "Proxy Engineer/Cybersecurity Engineer"
     ]
   },
   "first american payments systems": {
@@ -2098,8 +2099,8 @@
   "id.me": {
     "name": "ID.me",
     "first_seen": "2026-06-22",
-    "last_seen": "2026-06-22",
-    "hit_count": 2,
+    "last_seen": "2026-12-03",
+    "hit_count": 3,
     "sample_titles": [
       "Product Security Engineer"
     ]
@@ -2784,12 +2785,13 @@
   "gulf coast automation group": {
     "name": "Gulf Coast Automation Group",
     "first_seen": "2026-07-14",
-    "last_seen": "2026-10-15",
-    "hit_count": 36,
+    "last_seen": "2026-12-03",
+    "hit_count": 37,
     "sample_titles": [
       "Vulnerability Management & Offensive Security Analyst",
       "Information Security Engineer",
-      "Offensive Security Consultant - Penetration Tester"
+      "Offensive Security Consultant - Penetration Tester",
+      "IT Security Engineer"
     ]
   },
   "icon international group llc": {
@@ -3948,10 +3950,11 @@
   "sg2 recruiting": {
     "name": "SG2 Recruiting",
     "first_seen": "2026-08-22",
-    "last_seen": "2026-08-22",
-    "hit_count": 21,
+    "last_seen": "2026-12-03",
+    "hit_count": 23,
     "sample_titles": [
-      "Cyber Vulnerability Researcher"
+      "Cyber Vulnerability Researcher",
+      "Cybersecurity Engineer"
     ]
   },
   "msg entertainment holdings": {
@@ -6108,7 +6111,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-02",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
@@ -6120,6 +6123,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Application Security Engineer"
+    ]
+  },
+  "take-two interactive software": {
+    "name": "Take-Two Interactive Software",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "hit_count": 1,
+    "sample_titles": [
+      "Red Team Specialist"
     ]
   }
 }
