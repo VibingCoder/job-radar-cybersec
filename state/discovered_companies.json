@@ -3951,7 +3951,7 @@
     "name": "SG2 Recruiting",
     "first_seen": "2026-08-22",
     "last_seen": "2026-12-03",
-    "hit_count": 25,
+    "hit_count": 27,
     "sample_titles": [
       "Cyber Vulnerability Researcher",
       "Cybersecurity Engineer"
@@ -6111,7 +6111,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-03",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
@@ -6141,6 +6141,24 @@
     "hit_count": 1,
     "sample_titles": [
       "Application Security Engineer"
+    ]
+  },
+  "isphere innovation partners, llc": {
+    "name": "iSphere Innovation Partners, LLC",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
+    ]
+  },
+  "quantum sky": {
+    "name": "Quantum Sky",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "hit_count": 1,
+    "sample_titles": [
+      "Penetration Tester"
     ]
   }
 }
