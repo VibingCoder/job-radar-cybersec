@@ -1926,8 +1926,8 @@
   "meta": {
     "name": "Meta",
     "first_seen": "2026-06-16",
-    "last_seen": "2026-11-26",
-    "hit_count": 204,
+    "last_seen": "2026-12-05",
+    "hit_count": 205,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -3951,7 +3951,7 @@
     "name": "SG2 Recruiting",
     "first_seen": "2026-08-22",
     "last_seen": "2026-12-03",
-    "hit_count": 29,
+    "hit_count": 31,
     "sample_titles": [
       "Cyber Vulnerability Researcher",
       "Cybersecurity Engineer"
@@ -5912,8 +5912,8 @@
   "q-ctrl": {
     "name": "Q-Ctrl",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
-    "hit_count": 4,
+    "last_seen": "2026-12-04",
+    "hit_count": 5,
     "sample_titles": [
       "Security Engineer"
     ]
@@ -6111,7 +6111,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-04",
-    "hit_count": 5,
+    "hit_count": 6,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
@@ -6156,7 +6156,7 @@
     "name": "Quantum Sky",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
-    "hit_count": 2,
+    "hit_count": 3,
     "sample_titles": [
       "Penetration Tester"
     ]
@@ -6168,6 +6168,15 @@
     "hit_count": 1,
     "sample_titles": [
       "AI Security Engineer"
+    ]
+  },
+  "diverse lynx": {
+    "name": "Diverse Lynx",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "hit_count": 1,
+    "sample_titles": [
+      "Red Team / Offensive Security Analyst@Hybrid - New York, NY"
     ]
   }
 }
