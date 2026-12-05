@@ -90,8 +90,8 @@
   "spacex": {
     "name": "SpaceX",
     "first_seen": "2026-04-24",
-    "last_seen": "2026-12-02",
-    "hit_count": 11,
+    "last_seen": "2026-12-05",
+    "hit_count": 12,
     "sample_titles": [
       "Information Security Analyst",
       "Security Engineer (Embedded & Networking)",
@@ -1927,7 +1927,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-05",
-    "hit_count": 205,
+    "hit_count": 206,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -3951,7 +3951,7 @@
     "name": "SG2 Recruiting",
     "first_seen": "2026-08-22",
     "last_seen": "2026-12-03",
-    "hit_count": 31,
+    "hit_count": 33,
     "sample_titles": [
       "Cyber Vulnerability Researcher",
       "Cybersecurity Engineer"
@@ -6111,7 +6111,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-04",
-    "hit_count": 6,
+    "hit_count": 7,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
@@ -6156,7 +6156,7 @@
     "name": "Quantum Sky",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Penetration Tester"
     ]
@@ -6177,6 +6177,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Red Team / Offensive Security Analyst@Hybrid - New York, NY"
+    ]
+  },
+  "charles schwab": {
+    "name": "Charles Schwab",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "hit_count": 1,
+    "sample_titles": [
+      "AI Application Security Engineer"
     ]
   }
 }
