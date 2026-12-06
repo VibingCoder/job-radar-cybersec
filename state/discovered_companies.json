@@ -5721,8 +5721,8 @@
   "vets, inc": {
     "name": "VETS, Inc",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-10",
-    "hit_count": 1,
+    "last_seen": "2026-12-05",
+    "hit_count": 2,
     "sample_titles": [
       "Ready for a New Challenge? - Penetration Tester"
     ]
@@ -6110,8 +6110,8 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-04",
-    "hit_count": 7,
+    "last_seen": "2026-12-05",
+    "hit_count": 8,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
@@ -6183,7 +6183,7 @@
     "name": "Charles Schwab",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "AI Application Security Engineer"
     ]
