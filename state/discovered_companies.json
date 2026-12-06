@@ -1927,7 +1927,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-05",
-    "hit_count": 206,
+    "hit_count": 207,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -3688,13 +3688,14 @@
   "deloitte": {
     "name": "Deloitte",
     "first_seen": "2026-08-14",
-    "last_seen": "2026-11-26",
-    "hit_count": 105,
+    "last_seen": "2026-12-06",
+    "hit_count": 106,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
       "Cyber -AI Cloud Security Engineer - Consultant",
-      "Cyber Offensive Security Consultant - Red Team and AI - 376428"
+      "Cyber Offensive Security Consultant - Red Team and AI - 376428",
+      "Cloud Security Consultant - Azure Infrastructure & AI"
     ]
   },
   "teradata": {
@@ -5197,8 +5198,8 @@
   "idler": {
     "name": "idler",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-10-20",
-    "hit_count": 6,
+    "last_seen": "2026-12-06",
+    "hit_count": 7,
     "sample_titles": [
       "Offensive Security RL Researcher"
     ]
@@ -5408,10 +5409,11 @@
   "bright data": {
     "name": "Bright Data",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
-    "hit_count": 1,
+    "last_seen": "2026-12-06",
+    "hit_count": 2,
     "sample_titles": [
-      "Security Researcher - Bot Detection Adversarial Research"
+      "Security Researcher - Bot Detection Adversarial Research",
+      "Security Researcher - Bot Detection Adversarial Research - USA"
     ]
   },
   "b.s.d. capital dba lendistry": {
@@ -5785,8 +5787,8 @@
   "finix": {
     "name": "Finix",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
-    "hit_count": 4,
+    "last_seen": "2026-12-06",
+    "hit_count": 5,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
@@ -6111,7 +6113,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
-    "hit_count": 8,
+    "hit_count": 9,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
