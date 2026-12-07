@@ -5410,7 +5410,7 @@
     "name": "Bright Data",
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-06",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Security Researcher - Bot Detection Adversarial Research",
       "Security Researcher - Bot Detection Adversarial Research - USA"
@@ -6188,6 +6188,15 @@
     "hit_count": 2,
     "sample_titles": [
       "AI Application Security Engineer"
+    ]
+  },
+  "assurant": {
+    "name": "Assurant",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "hit_count": 1,
+    "sample_titles": [
+      "Offensive Security Engineer (Red Team Operator)"
     ]
   }
 }
