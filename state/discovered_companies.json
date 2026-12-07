@@ -1927,7 +1927,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-05",
-    "hit_count": 207,
+    "hit_count": 208,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -5199,7 +5199,7 @@
     "name": "idler",
     "first_seen": "2026-10-15",
     "last_seen": "2026-12-06",
-    "hit_count": 7,
+    "hit_count": 8,
     "sample_titles": [
       "Offensive Security RL Researcher"
     ]
@@ -5410,7 +5410,7 @@
     "name": "Bright Data",
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-06",
-    "hit_count": 2,
+    "hit_count": 3,
     "sample_titles": [
       "Security Researcher - Bot Detection Adversarial Research",
       "Security Researcher - Bot Detection Adversarial Research - USA"
@@ -5788,7 +5788,7 @@
     "name": "Finix",
     "first_seen": "2026-11-12",
     "last_seen": "2026-12-06",
-    "hit_count": 5,
+    "hit_count": 6,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
@@ -6112,8 +6112,8 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-05",
-    "hit_count": 9,
+    "last_seen": "2026-12-06",
+    "hit_count": 10,
     "sample_titles": [
       "Information Security Analyst - Hybrid"
     ]
