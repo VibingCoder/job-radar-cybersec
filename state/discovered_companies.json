@@ -3688,8 +3688,8 @@
   "deloitte": {
     "name": "Deloitte",
     "first_seen": "2026-08-14",
-    "last_seen": "2026-12-06",
-    "hit_count": 106,
+    "last_seen": "2026-12-08",
+    "hit_count": 107,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -5411,7 +5411,7 @@
     "name": "Bright Data",
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-06",
-    "hit_count": 5,
+    "hit_count": 6,
     "sample_titles": [
       "Security Researcher - Bot Detection Adversarial Research",
       "Security Researcher - Bot Detection Adversarial Research - USA"
@@ -6113,10 +6113,11 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-06",
-    "hit_count": 10,
+    "last_seen": "2026-12-08",
+    "hit_count": 11,
     "sample_titles": [
-      "Information Security Analyst - Hybrid"
+      "Information Security Analyst - Hybrid",
+      "Information Security Analyst - Hybrid/Remote"
     ]
   },
   "uniswap": {
