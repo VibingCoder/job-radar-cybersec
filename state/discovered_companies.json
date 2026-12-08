@@ -5017,10 +5017,11 @@
   "aumnitech llc": {
     "name": "Aumnitech LLC",
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-13",
-    "hit_count": 4,
+    "last_seen": "2026-12-07",
+    "hit_count": 5,
     "sample_titles": [
-      "Security Engineer - Engineering Security"
+      "Security Engineer - Engineering Security",
+      "SAP Security Consultant"
     ]
   },
   "vkore solutions": {
@@ -5410,7 +5411,7 @@
     "name": "Bright Data",
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-06",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Security Researcher - Bot Detection Adversarial Research",
       "Security Researcher - Bot Detection Adversarial Research - USA"
@@ -6194,7 +6195,7 @@
     "name": "Assurant",
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Offensive Security Engineer (Red Team Operator)"
     ]
