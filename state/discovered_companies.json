@@ -540,8 +540,8 @@
   "insight global": {
     "name": "Insight Global",
     "first_seen": "2026-05-03",
-    "last_seen": "2026-10-23",
-    "hit_count": 92,
+    "last_seen": "2026-12-09",
+    "hit_count": 93,
     "sample_titles": [
       "AI Security Engineer",
       "Security Engineer",
@@ -6113,8 +6113,8 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-08",
-    "hit_count": 11,
+    "last_seen": "2026-12-09",
+    "hit_count": 12,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6186,10 +6186,11 @@
   "charles schwab": {
     "name": "Charles Schwab",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "hit_count": 2,
+    "last_seen": "2026-12-09",
+    "hit_count": 3,
     "sample_titles": [
-      "AI Application Security Engineer"
+      "AI Application Security Engineer",
+      "Security Engineer"
     ]
   },
   "assurant": {
@@ -6205,9 +6206,27 @@
     "name": "Conch Technologies",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Penetration Tester"
+    ]
+  },
+  "clickhouse": {
+    "name": "ClickHouse",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "hit_count": 1,
+    "sample_titles": [
+      "Offensive Security Engineer - AMER"
+    ]
+  },
+  "wcg clinical": {
+    "name": "WCG Clinical",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "hit_count": 3,
+    "sample_titles": [
+      "AI Security Engineer"
     ]
   }
 }
