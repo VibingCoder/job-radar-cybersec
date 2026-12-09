@@ -3689,7 +3689,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-12-08",
-    "hit_count": 107,
+    "hit_count": 108,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -6199,6 +6199,15 @@
     "hit_count": 2,
     "sample_titles": [
       "Offensive Security Engineer (Red Team Operator)"
+    ]
+  },
+  "conch technologies": {
+    "name": "Conch Technologies",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "hit_count": 1,
+    "sample_titles": [
+      "Penetration Tester"
     ]
   }
 }
