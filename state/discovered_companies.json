@@ -3543,11 +3543,12 @@
   "pnc bank": {
     "name": "PNC Bank",
     "first_seen": "2026-08-09",
-    "last_seen": "2026-08-21",
-    "hit_count": 2,
+    "last_seen": "2026-12-11",
+    "hit_count": 3,
     "sample_titles": [
       "Cloud Security Engineer - Azure Defender/Prisma Cloud/Cortex Cloud",
-      "Security Engineer - Cryptographic Engineer for Post Quantum Cryptography"
+      "Security Engineer - Cryptographic Engineer for Post Quantum Cryptography",
+      "Security Testing Specialist- Penetration Tester"
     ]
   },
   "neros technologies": {
@@ -5374,8 +5375,8 @@
   "level blue": {
     "name": "Level Blue",
     "first_seen": "2026-10-22",
-    "last_seen": "2026-10-22",
-    "hit_count": 4,
+    "last_seen": "2026-12-11",
+    "hit_count": 5,
     "sample_titles": [
       "Cyber Consultant, DFIR"
     ]
@@ -6114,7 +6115,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-10",
-    "hit_count": 14,
+    "hit_count": 15,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6206,7 +6207,7 @@
     "name": "Conch Technologies",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Penetration Tester"
     ]
@@ -6215,7 +6216,7 @@
     "name": "ClickHouse",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Offensive Security Engineer - AMER"
     ]
@@ -6242,6 +6243,51 @@
     "name": "Randstad Digital",
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-10",
+    "hit_count": 1,
+    "sample_titles": [
+      "Application & API Security Engineer (Akamai / WAF)"
+    ]
+  },
+  "pnc": {
+    "name": "PNC",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "hit_count": 2,
+    "sample_titles": [
+      "Security Testing Specialist- Penetration Tester"
+    ]
+  },
+  "a10 networks": {
+    "name": "A10 Networks",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cybersecurity Product and Security Engineer"
+    ]
+  },
+  "varda space": {
+    "name": "Varda Space",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cloud Security Engineer"
+    ]
+  },
+  "arq": {
+    "name": "Arq",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "hit_count": 1,
+    "sample_titles": [
+      "Application Security Engineer"
+    ]
+  },
+  "zipstaff": {
+    "name": "ZipStaff",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
     "hit_count": 1,
     "sample_titles": [
       "Application & API Security Engineer (Akamai / WAF)"
