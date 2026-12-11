@@ -1927,7 +1927,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-10",
-    "hit_count": 210,
+    "hit_count": 211,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -6113,8 +6113,8 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-09",
-    "hit_count": 13,
+    "last_seen": "2026-12-10",
+    "hit_count": 14,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6206,7 +6206,7 @@
     "name": "Conch Technologies",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "hit_count": 3,
+    "hit_count": 4,
     "sample_titles": [
       "Penetration Tester"
     ]
@@ -6215,7 +6215,7 @@
     "name": "ClickHouse",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "hit_count": 2,
+    "hit_count": 3,
     "sample_titles": [
       "Offensive Security Engineer - AMER"
     ]
