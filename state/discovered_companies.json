@@ -3544,7 +3544,7 @@
     "name": "PNC Bank",
     "first_seen": "2026-08-09",
     "last_seen": "2026-12-11",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Cloud Security Engineer - Azure Defender/Prisma Cloud/Cortex Cloud",
       "Security Engineer - Cryptographic Engineer for Post Quantum Cryptography",
@@ -6115,7 +6115,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-11",
-    "hit_count": 16,
+    "hit_count": 17,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6207,7 +6207,7 @@
     "name": "Conch Technologies",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "hit_count": 6,
+    "hit_count": 7,
     "sample_titles": [
       "Penetration Tester"
     ]
@@ -6216,7 +6216,7 @@
     "name": "ClickHouse",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
-    "hit_count": 5,
+    "hit_count": 6,
     "sample_titles": [
       "Offensive Security Engineer - AMER"
     ]
@@ -6252,7 +6252,7 @@
     "name": "PNC",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "hit_count": 4,
+    "hit_count": 7,
     "sample_titles": [
       "Security Testing Specialist- Penetration Tester"
     ]
@@ -6261,7 +6261,7 @@
     "name": "A10 Networks",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "hit_count": 2,
+    "hit_count": 3,
     "sample_titles": [
       "Cybersecurity Product and Security Engineer"
     ]
@@ -6297,7 +6297,7 @@
     "name": "Varda Space Industries",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
@@ -6306,6 +6306,15 @@
     "name": "Hyperbolic",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
+    ]
+  },
+  "hca healthcare": {
+    "name": "HCA Healthcare",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "hit_count": 1,
     "sample_titles": [
       "Security Engineer"
