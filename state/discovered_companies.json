@@ -6115,7 +6115,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-15",
-    "hit_count": 21,
+    "hit_count": 22,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6261,7 +6261,7 @@
     "name": "A10 Networks",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11",
-    "hit_count": 7,
+    "hit_count": 8,
     "sample_titles": [
       "Cybersecurity Product and Security Engineer"
     ]
@@ -6324,7 +6324,7 @@
     "name": "WithCoverage",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
@@ -6363,6 +6363,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Ethical Hacker / Penetration Tester"
+    ]
+  },
+  "omegahires": {
+    "name": "OmegaHires",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "hit_count": 1,
+    "sample_titles": [
+      "Azure Cloud Security Engineer"
     ]
   }
 }
