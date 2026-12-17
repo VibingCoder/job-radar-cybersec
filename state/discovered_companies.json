@@ -306,8 +306,8 @@
   "amazon": {
     "name": "Amazon",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-11-22",
-    "hit_count": 192,
+    "last_seen": "2026-12-17",
+    "hit_count": 193,
     "sample_titles": [
       "Physical Security Engineer, Data Center Design Engineering",
       "Security Engineer, AWS Security",
@@ -6115,7 +6115,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-16",
-    "hit_count": 25,
+    "hit_count": 26,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6324,7 +6324,7 @@
     "name": "WithCoverage",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "hit_count": 8,
+    "hit_count": 9,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
