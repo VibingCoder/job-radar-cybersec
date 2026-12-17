@@ -307,7 +307,7 @@
     "name": "Amazon",
     "first_seen": "2026-04-29",
     "last_seen": "2026-12-17",
-    "hit_count": 193,
+    "hit_count": 194,
     "sample_titles": [
       "Physical Security Engineer, Data Center Design Engineering",
       "Security Engineer, AWS Security",
@@ -6115,7 +6115,7 @@
     "name": "Genesis10",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-16",
-    "hit_count": 26,
+    "hit_count": 27,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6324,7 +6324,7 @@
     "name": "WithCoverage",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "hit_count": 9,
+    "hit_count": 10,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
@@ -6381,6 +6381,24 @@
     "hit_count": 1,
     "sample_titles": [
       "Security Engineer, Product Security"
+    ]
+  },
+  "gritter francona": {
+    "name": "Gritter Francona",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "hit_count": 1,
+    "sample_titles": [
+      "Network Security Engineer"
+    ]
+  },
+  "epic systems, inc,": {
+    "name": "Epic Systems, Inc,",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "hit_count": 1,
+    "sample_titles": [
+      "Endpoint Security Engineer"
     ]
   }
 }
