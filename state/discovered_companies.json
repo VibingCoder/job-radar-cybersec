@@ -6114,8 +6114,8 @@
   "genesis10": {
     "name": "Genesis10",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-16",
-    "hit_count": 27,
+    "last_seen": "2026-12-17",
+    "hit_count": 28,
     "sample_titles": [
       "Information Security Analyst - Hybrid",
       "Information Security Analyst - Hybrid/Remote"
@@ -6359,8 +6359,8 @@
   "mks2 technologies": {
     "name": "MKS2 Technologies",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "hit_count": 1,
+    "last_seen": "2026-12-17",
+    "hit_count": 2,
     "sample_titles": [
       "Ethical Hacker / Penetration Tester"
     ]
