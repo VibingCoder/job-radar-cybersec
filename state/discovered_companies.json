@@ -759,8 +759,8 @@
   "robert half": {
     "name": "Robert Half",
     "first_seen": "2026-05-09",
-    "last_seen": "2026-11-10",
-    "hit_count": 20,
+    "last_seen": "2026-12-19",
+    "hit_count": 21,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
@@ -4346,10 +4346,11 @@
   "volta": {
     "name": "Volta",
     "first_seen": "2026-09-10",
-    "last_seen": "2026-09-10",
-    "hit_count": 1,
+    "last_seen": "2026-12-19",
+    "hit_count": 2,
     "sample_titles": [
-      "Security Engineer, Compliance Focus"
+      "Security Engineer, Compliance Focus",
+      "Product Security Engineer"
     ]
   },
   "people culture talent": {
