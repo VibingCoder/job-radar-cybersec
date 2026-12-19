@@ -306,8 +306,8 @@
   "amazon": {
     "name": "Amazon",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-12-17",
-    "hit_count": 194,
+    "last_seen": "2026-12-19",
+    "hit_count": 195,
     "sample_titles": [
       "Physical Security Engineer, Data Center Design Engineering",
       "Security Engineer, AWS Security",
@@ -1239,8 +1239,8 @@
   "mercor": {
     "name": "Mercor",
     "first_seen": "2026-05-23",
-    "last_seen": "2026-11-11",
-    "hit_count": 26,
+    "last_seen": "2026-12-19",
+    "hit_count": 28,
     "sample_titles": [
       "Cyber Security Engineer",
       "Penetration Tester",
@@ -6435,6 +6435,15 @@
     "hit_count": 1,
     "sample_titles": [
       "IT Security Analyst"
+    ]
+  },
+  "impiricus": {
+    "name": "Impiricus",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cybersecurity Engineer"
     ]
   }
 }
