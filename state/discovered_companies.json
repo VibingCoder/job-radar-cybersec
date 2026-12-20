@@ -1927,7 +1927,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-19",
-    "hit_count": 219,
+    "hit_count": 220,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -6451,9 +6451,27 @@
     "name": "Collinear AI",
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-20",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "MTS - Research (Offensive Security)"
+    ]
+  },
+  "composio": {
+    "name": "Composio",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
+    ]
+  },
+  "worldwide golf": {
+    "name": "Worldwide Golf",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cybersecurity Engineer"
     ]
   }
 }
