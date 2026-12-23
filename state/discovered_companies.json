@@ -760,12 +760,13 @@
   "robert half": {
     "name": "Robert Half",
     "first_seen": "2026-05-09",
-    "last_seen": "2026-12-19",
-    "hit_count": 21,
+    "last_seen": "2026-12-23",
+    "hit_count": 22,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
-      "Systems Security Engineer"
+      "Systems Security Engineer",
+      "Penetration Tester"
     ]
   },
   "booz allen hamilton": {
@@ -1928,7 +1929,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-19",
-    "hit_count": 226,
+    "hit_count": 227,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -6473,6 +6474,15 @@
     "hit_count": 6,
     "sample_titles": [
       "Cybersecurity Engineer"
+    ]
+  },
+  "litera": {
+    "name": "Litera",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
     ]
   }
 }
