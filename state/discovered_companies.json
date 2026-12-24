@@ -761,7 +761,7 @@
     "name": "Robert Half",
     "first_seen": "2026-05-09",
     "last_seen": "2026-12-23",
-    "hit_count": 24,
+    "hit_count": 25,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
@@ -1929,7 +1929,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-19",
-    "hit_count": 230,
+    "hit_count": 232,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -2515,13 +2515,14 @@
   "accenture federal services": {
     "name": "Accenture Federal Services",
     "first_seen": "2026-07-04",
-    "last_seen": "2026-11-01",
-    "hit_count": 68,
+    "last_seen": "2026-12-24",
+    "hit_count": 69,
     "sample_titles": [
       "Penetration Tester",
       "Application Security Engineer",
       "Security Engineer - Vulnerability Management",
-      "Cyber Security Engineer"
+      "Cyber Security Engineer",
+      "Cryptography Security Analyst"
     ]
   },
   "east west bank": {
@@ -6502,6 +6503,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Information Systems Security Engineer (ISSE)"
+    ]
+  },
+  "jobgether": {
+    "name": "Jobgether",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "hit_count": 2,
+    "sample_titles": [
+      "Cloud Security Engineer"
     ]
   }
 }
