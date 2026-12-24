@@ -761,7 +761,7 @@
     "name": "Robert Half",
     "first_seen": "2026-05-09",
     "last_seen": "2026-12-23",
-    "hit_count": 25,
+    "hit_count": 26,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
@@ -2516,7 +2516,7 @@
     "name": "Accenture Federal Services",
     "first_seen": "2026-07-04",
     "last_seen": "2026-12-24",
-    "hit_count": 69,
+    "hit_count": 70,
     "sample_titles": [
       "Penetration Tester",
       "Application Security Engineer",
@@ -5362,8 +5362,8 @@
   "dan solutions": {
     "name": "DAN Solutions",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-21",
-    "hit_count": 1,
+    "last_seen": "2026-12-24",
+    "hit_count": 2,
     "sample_titles": [
       "Forescout Cyber Security Engineer"
     ]
@@ -6509,9 +6509,27 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 2,
+    "hit_count": 4,
     "sample_titles": [
       "Cloud Security Engineer"
+    ]
+  },
+  "cerberus cyber solutions": {
+    "name": "Cerberus Cyber Solutions",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cyber Security Engineer Mid-Level"
+    ]
+  },
+  "boab ventures": {
+    "name": "BOAB Ventures",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "hit_count": 1,
+    "sample_titles": [
+      "Information Systems Security Engineer"
     ]
   }
 }
