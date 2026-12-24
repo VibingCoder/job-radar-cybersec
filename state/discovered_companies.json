@@ -761,7 +761,7 @@
     "name": "Robert Half",
     "first_seen": "2026-05-09",
     "last_seen": "2026-12-23",
-    "hit_count": 23,
+    "hit_count": 24,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
@@ -1929,7 +1929,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-19",
-    "hit_count": 228,
+    "hit_count": 230,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -4975,10 +4975,11 @@
   "visa": {
     "name": "VISA",
     "first_seen": "2026-10-06",
-    "last_seen": "2026-10-09",
-    "hit_count": 4,
+    "last_seen": "2026-12-23",
+    "hit_count": 5,
     "sample_titles": [
-      "Cybersecurity Engineer - Product Development"
+      "Cybersecurity Engineer - Product Development",
+      "Cybersecurity Engineer - AI Agent - Local Candidate"
     ]
   },
   "direct counsel": {
@@ -6480,7 +6481,7 @@
     "name": "Litera",
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-23",
-    "hit_count": 2,
+    "hit_count": 3,
     "sample_titles": [
       "Security Engineer"
     ]
@@ -6492,6 +6493,15 @@
     "hit_count": 2,
     "sample_titles": [
       "Information Security Engineer"
+    ]
+  },
+  "powder river industries, llc": {
+    "name": "Powder River Industries, LLC",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "hit_count": 1,
+    "sample_titles": [
+      "Information Systems Security Engineer (ISSE)"
     ]
   }
 }
