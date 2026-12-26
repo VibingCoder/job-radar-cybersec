@@ -761,7 +761,7 @@
     "name": "Robert Half",
     "first_seen": "2026-05-09",
     "last_seen": "2026-12-23",
-    "hit_count": 32,
+    "hit_count": 33,
     "sample_titles": [
       "Cyber Security Engineer",
       "IAM/Security Engineer",
@@ -2494,7 +2494,7 @@
     "name": "Accenture",
     "first_seen": "2026-07-03",
     "last_seen": "2026-12-25",
-    "hit_count": 63,
+    "hit_count": 64,
     "sample_titles": [
       "Penetration Tester",
       "Application Security Engineer",
@@ -6509,7 +6509,7 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 16,
+    "hit_count": 18,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
@@ -6545,9 +6545,18 @@
     "name": "Conduct",
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Offensive Security Engineer"
+    ]
+  },
+  "energy ogre": {
+    "name": "Energy Ogre",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "hit_count": 1,
+    "sample_titles": [
+      "Cloud Security Engineer (AWS)"
     ]
   }
 }
