@@ -1929,7 +1929,7 @@
     "name": "Meta",
     "first_seen": "2026-06-16",
     "last_seen": "2026-12-26",
-    "hit_count": 233,
+    "hit_count": 234,
     "sample_titles": [
       "Network Security Engineer, Infrastructure",
       "Security Engineer, Applied AI",
@@ -2494,7 +2494,7 @@
     "name": "Accenture",
     "first_seen": "2026-07-03",
     "last_seen": "2026-12-25",
-    "hit_count": 65,
+    "hit_count": 66,
     "sample_titles": [
       "Penetration Tester",
       "Application Security Engineer",
@@ -4238,7 +4238,7 @@
     "name": "EY",
     "first_seen": "2026-09-03",
     "last_seen": "2026-12-26",
-    "hit_count": 44,
+    "hit_count": 45,
     "sample_titles": [
       "Offensive Security Analyst",
       "STS Endpoint Security Engineer",
@@ -6509,7 +6509,7 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 20,
+    "hit_count": 22,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
@@ -6545,7 +6545,7 @@
     "name": "Conduct",
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
-    "hit_count": 6,
+    "hit_count": 7,
     "sample_titles": [
       "Offensive Security Engineer"
     ]
