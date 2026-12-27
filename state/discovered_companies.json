@@ -3798,8 +3798,8 @@
   "acrisure": {
     "name": "Acrisure",
     "first_seen": "2026-08-18",
-    "last_seen": "2026-11-14",
-    "hit_count": 52,
+    "last_seen": "2026-12-27",
+    "hit_count": 53,
     "sample_titles": [
       "Security Incident Response Engineer",
       "Red Team Engineer"
@@ -4238,7 +4238,7 @@
     "name": "EY",
     "first_seen": "2026-09-03",
     "last_seen": "2026-12-26",
-    "hit_count": 46,
+    "hit_count": 47,
     "sample_titles": [
       "Offensive Security Analyst",
       "STS Endpoint Security Engineer",
@@ -4976,8 +4976,8 @@
   "visa": {
     "name": "VISA",
     "first_seen": "2026-10-06",
-    "last_seen": "2026-12-23",
-    "hit_count": 5,
+    "last_seen": "2026-12-27",
+    "hit_count": 6,
     "sample_titles": [
       "Cybersecurity Engineer - Product Development",
       "Cybersecurity Engineer - AI Agent - Local Candidate"
@@ -6509,7 +6509,7 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 24,
+    "hit_count": 26,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
@@ -6557,6 +6557,24 @@
     "hit_count": 1,
     "sample_titles": [
       "Cloud Security Engineer (AWS)"
+    ]
+  },
+  "sri tech": {
+    "name": "SRI Tech",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "hit_count": 1,
+    "sample_titles": [
+      "SAST Security Engineer"
+    ]
+  },
+  "x": {
+    "name": "X",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer, GRC Frameworks & AI Governance"
     ]
   }
 }
