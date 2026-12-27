@@ -2494,7 +2494,7 @@
     "name": "Accenture",
     "first_seen": "2026-07-03",
     "last_seen": "2026-12-25",
-    "hit_count": 66,
+    "hit_count": 67,
     "sample_titles": [
       "Penetration Tester",
       "Application Security Engineer",
@@ -4238,7 +4238,7 @@
     "name": "EY",
     "first_seen": "2026-09-03",
     "last_seen": "2026-12-26",
-    "hit_count": 45,
+    "hit_count": 46,
     "sample_titles": [
       "Offensive Security Analyst",
       "STS Endpoint Security Engineer",
@@ -6509,7 +6509,7 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 22,
+    "hit_count": 24,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
