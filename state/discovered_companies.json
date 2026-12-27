@@ -307,8 +307,8 @@
   "amazon": {
     "name": "Amazon",
     "first_seen": "2026-04-29",
-    "last_seen": "2026-12-19",
-    "hit_count": 195,
+    "last_seen": "2026-12-27",
+    "hit_count": 196,
     "sample_titles": [
       "Physical Security Engineer, Data Center Design Engineering",
       "Security Engineer, AWS Security",
@@ -3799,7 +3799,7 @@
     "name": "Acrisure",
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-27",
-    "hit_count": 53,
+    "hit_count": 54,
     "sample_titles": [
       "Security Incident Response Engineer",
       "Red Team Engineer"
@@ -4238,7 +4238,7 @@
     "name": "EY",
     "first_seen": "2026-09-03",
     "last_seen": "2026-12-26",
-    "hit_count": 47,
+    "hit_count": 48,
     "sample_titles": [
       "Offensive Security Analyst",
       "STS Endpoint Security Engineer",
@@ -4977,7 +4977,7 @@
     "name": "VISA",
     "first_seen": "2026-10-06",
     "last_seen": "2026-12-27",
-    "hit_count": 6,
+    "hit_count": 7,
     "sample_titles": [
       "Cybersecurity Engineer - Product Development",
       "Cybersecurity Engineer - AI Agent - Local Candidate"
@@ -6509,7 +6509,7 @@
     "name": "Jobgether",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
-    "hit_count": 26,
+    "hit_count": 28,
     "sample_titles": [
       "Cloud Security Engineer"
     ]
