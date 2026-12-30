@@ -308,7 +308,7 @@
     "name": "Amazon",
     "first_seen": "2026-04-29",
     "last_seen": "2026-12-27",
-    "hit_count": 204,
+    "hit_count": 205,
     "sample_titles": [
       "Physical Security Engineer, Data Center Design Engineering",
       "Security Engineer, AWS Security",
@@ -3693,7 +3693,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-12-28",
-    "hit_count": 114,
+    "hit_count": 115,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -3799,7 +3799,7 @@
     "name": "Acrisure",
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-27",
-    "hit_count": 62,
+    "hit_count": 63,
     "sample_titles": [
       "Security Incident Response Engineer",
       "Red Team Engineer"
@@ -6581,7 +6581,7 @@
     "name": "MIL Corporation",
     "first_seen": "2026-12-28",
     "last_seen": "2026-12-28",
-    "hit_count": 4,
+    "hit_count": 5,
     "sample_titles": [
       "Web Security Engineer (Security Engineering, Associate)"
     ]
