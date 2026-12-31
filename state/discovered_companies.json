@@ -3106,8 +3106,8 @@
   "cognizant": {
     "name": "Cognizant",
     "first_seen": "2026-07-23",
-    "last_seen": "2026-11-22",
-    "hit_count": 2,
+    "last_seen": "2026-12-31",
+    "hit_count": 7,
     "sample_titles": [
       "Application Security Engineer",
       "Application Security Engineer - SAST, DAST & SCA"
@@ -3693,7 +3693,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-12-28",
-    "hit_count": 118,
+    "hit_count": 119,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -3799,7 +3799,7 @@
     "name": "Acrisure",
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-27",
-    "hit_count": 66,
+    "hit_count": 67,
     "sample_titles": [
       "Security Incident Response Engineer",
       "Red Team Engineer"
