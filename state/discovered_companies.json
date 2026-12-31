@@ -3693,7 +3693,7 @@
     "name": "Deloitte",
     "first_seen": "2026-08-14",
     "last_seen": "2026-12-28",
-    "hit_count": 117,
+    "hit_count": 118,
     "sample_titles": [
       "Cyber Oracle Identity Analyst / Security Engineer I",
       "Cyber Identity - CIAM Security Engineer/Consultant",
@@ -3799,7 +3799,7 @@
     "name": "Acrisure",
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-27",
-    "hit_count": 65,
+    "hit_count": 66,
     "sample_titles": [
       "Security Incident Response Engineer",
       "Red Team Engineer"
@@ -6581,7 +6581,7 @@
     "name": "MIL Corporation",
     "first_seen": "2026-12-28",
     "last_seen": "2026-12-28",
-    "hit_count": 7,
+    "hit_count": 8,
     "sample_titles": [
       "Web Security Engineer (Security Engineering, Associate)"
     ]
@@ -6602,6 +6602,15 @@
     "hit_count": 1,
     "sample_titles": [
       "Cloud Security Engineer"
+    ]
+  },
+  "new york city housing development corporation": {
+    "name": "New York City Housing Development Corporation",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "hit_count": 1,
+    "sample_titles": [
+      "Network Security Engineer"
     ]
   }
 }
