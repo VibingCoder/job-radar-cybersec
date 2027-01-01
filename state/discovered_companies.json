@@ -6630,5 +6630,14 @@
     "sample_titles": [
       "Security Engineer"
     ]
+  },
+  "allstate": {
+    "name": "Allstate",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "hit_count": 1,
+    "sample_titles": [
+      "Product Security Engineer"
+    ]
   }
 }
