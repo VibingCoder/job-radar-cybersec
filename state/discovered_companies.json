@@ -722,11 +722,12 @@
   "kforce": {
     "name": "Kforce",
     "first_seen": "2026-05-07",
-    "last_seen": "2026-05-09",
-    "hit_count": 5,
+    "last_seen": "2027-01-01",
+    "hit_count": 6,
     "sample_titles": [
       "Security Engineer and System Administrator",
-      "Network Security Engineer - Onsite"
+      "Network Security Engineer - Onsite",
+      "Product Security Engineer"
     ]
   },
   "jpmorgan chase & co.": {
@@ -6635,7 +6636,7 @@
     "name": "Allstate",
     "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
-    "hit_count": 1,
+    "hit_count": 2,
     "sample_titles": [
       "Product Security Engineer"
     ]
