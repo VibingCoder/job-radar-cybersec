@@ -3107,7 +3107,7 @@
     "name": "Cognizant",
     "first_seen": "2026-07-23",
     "last_seen": "2026-12-31",
-    "hit_count": 12,
+    "hit_count": 15,
     "sample_titles": [
       "Application Security Engineer",
       "Application Security Engineer - SAST, DAST & SCA"
@@ -6620,6 +6620,15 @@
     "hit_count": 5,
     "sample_titles": [
       "IT Security Engineer"
+    ]
+  },
+  "first resonance": {
+    "name": "First Resonance",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "hit_count": 1,
+    "sample_titles": [
+      "Security Engineer"
     ]
   }
 }
